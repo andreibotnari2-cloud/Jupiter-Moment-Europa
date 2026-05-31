@@ -6,6 +6,8 @@ build/
 # Dependencies
 node_modules/
 
+next-env.d.ts
+
 # Misc
 .DS_Store
 *.pem
